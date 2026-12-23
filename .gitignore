@@ -19,3 +19,6 @@ next-env.d.ts
 .vercel
 .claude/
 .github/modernize/
+
+.env*
+!.env.example

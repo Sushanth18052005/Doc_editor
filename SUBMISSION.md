@@ -8,7 +8,7 @@
 | AI workflow note | `docs/AI_WORKFLOW.md` |
 | Screenshots | `docs/screenshots/` |
 | Live product URL | **TO ADD** |
-| Walkthrough video URL | `VIDEO_URL.txt` (**TO ADD**) |
+| Walkthrough video | `VIDEO_URL.txt`, and `walkthrough/` with captions |
 
 ## Test accounts
 

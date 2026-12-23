@@ -11,6 +11,7 @@
 
 - Setting up the project, API routes and seed data.
 - Independent review: one model checking another's work found problems its own tests missed.
+- Recording the walkthrough: a script drove the real app, and a computer voice read the narration.
 - Writing two-person browser tests, which are slow to do by hand.
 
 ## What was changed or rejected

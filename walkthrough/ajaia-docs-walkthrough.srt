@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:04,006
+This is Ajaia Docs, a lightweight document editor for teams.
+
+2
+00:00:04,006 --> 00:00:13,153
+In the next few minutes you will see the main user flow, the key decisions behind it, what was left out, and how AI was used to build it.
+
+3
+00:00:13,980 --> 00:00:19,350
+Sign in is simulated, so reviewers can switch between people without passwords.
+
+4
+00:00:19,350 --> 00:00:20,846
+We will start as Maya.
+
+5
+00:00:20,846 --> 00:00:29,683
+Her documents are at the top, and documents other people shared with her are listed separately, with her access level on each one.
+
+6
+00:00:30,609 --> 00:00:32,634
+Let's create a document.
+
+7
+00:00:32,634 --> 00:00:35,840
+The title and text save automatically.
+
+8
+00:00:35,840 --> 00:00:43,433
+There are headings, lists, bold, italic, underline, highlighting, fonts, sizes and colors.
+
+9
+00:00:43,433 --> 00:00:48,073
+The outline on the left fills in as headings are added.
+
+10
+00:00:48,909 --> 00:00:51,217
+Existing files can come in too.
+
+11
+00:00:51,217 --> 00:00:57,172
+Text, Markdown and Word files are supported, and unsupported types are rejected.
+
+12
+00:00:57,172 --> 00:00:58,959
+Here is a Word document.
+
+13
+00:00:58,959 --> 00:01:03,648
+The preview shows what you will get before anything is created.
+
+14
+00:01:05,019 --> 00:01:08,765
+On the left is the page as Microsoft Word draws it.
+
+15
+00:01:08,765 --> 00:01:11,996
+On the right is the same file in the editor.
+
+16
+00:01:11,996 --> 00:01:18,898
+Fonts, colors, spacing, table shading and numbering are kept, and all of it is still editable.
+
+17
+00:01:20,000 --> 00:01:22,082
+Now Maya shares the document.
+
+18
+00:01:22,082 --> 00:01:27,684
+She chooses a teammate, and decides whether that person can edit or only read.
+
+19
+00:01:27,684 --> 00:01:32,998
+The server checks these rules on every request, not just in the interface.
+
+20
+00:01:34,280 --> 00:01:38,536
+Here are Maya and Arun in the same document, side by side.
+
+21
+00:01:38,536 --> 00:01:41,324
+Each sees the other's cursor and name.
+
+22
+00:01:41,324 --> 00:01:45,580
+They can type at the same time, and both changes are kept.
+
+23
+00:01:45,580 --> 00:01:50,643
+There are no conflict warnings, and undo only affects your own edits.
+
+24
+00:01:51,460 --> 00:01:58,237
+If Maya changes Arun to view only, it applies right away, even though he has the document open.
+
+25
+00:01:58,237 --> 00:02:01,519
+His toolbar disappears and the text is locked.
+
+26
+00:02:02,350 --> 00:02:05,512
+Earlier versions are kept as people work.
+
+27
+00:02:05,512 --> 00:02:08,753
+You can open one, read it, and restore it.
+
+28
+00:02:08,753 --> 00:02:13,998
+Whatever was there before is saved too, so restoring is always safe.
+
+29
+00:02:15,100 --> 00:02:20,785
+Back on the document list, several documents can be selected and deleted together.
+
+30
+00:02:20,785 --> 00:02:23,281
+Only an owner can delete a document.
+
+31
+00:02:23,281 --> 00:02:26,748
+Everyone else can just take it off their own list.
+
+32
+00:02:27,850 --> 00:02:30,159
+Three decisions shaped the build.
+
+33
+00:02:30,159 --> 00:02:36,669
+First, live editing uses Yjs, which merges changes instead of asking people to pick a winner.
+
+34
+00:02:36,669 --> 00:02:41,638
+Second, it runs over short web requests rather than an open connection.
+
+35
+00:02:41,638 --> 00:02:47,238
+That adds about half a second of delay, but it works on free serverless hosting.
+
+36
+00:02:47,238 --> 00:02:52,698
+Third, every document is cleaned and checked on the server before it is saved.
+
+37
+00:02:53,450 --> 00:02:56,212
+Some things were left out on purpose.
+
+38
+00:02:56,212 --> 00:03:00,767
+There are no real accounts, no comments, and no offline mode.
+
+39
+00:03:00,767 --> 00:03:07,113
+Word headers, footers and text boxes are not imported, and pages scroll continuously.
+
+40
+00:03:07,113 --> 00:03:12,713
+With a few more hours, comments would come first, followed by real sign in.
+
+41
+00:03:13,540 --> 00:03:15,359
+AI did most of the coding.
+
+42
+00:03:15,359 --> 00:03:19,278
+DeepSeek, running in Kilo Code, built the first version.
+
+43
+00:03:19,278 --> 00:03:27,956
+Claude Code then reviewed it, fixed the bugs it found, added live editing and Word formatting, and redesigned the interface.
+
+44
+00:03:27,956 --> 00:03:37,893
+Its output was checked with thirty nine unit tests, sixteen browser tests with real two person sessions, and a comparison against Word itself.
+
+45
+00:03:37,893 --> 00:03:42,022
+This walkthrough was recorded and narrated with AI as well.
+
+46
+00:03:42,770 --> 00:03:44,357
+That is Ajaia Docs.
+
+47
+00:03:44,357 --> 00:03:49,537
+The code, the tests and the setup steps are in the repository.
+
+48
+00:03:49,537 --> 00:03:51,209
+Thanks for watching.
