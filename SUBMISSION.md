@@ -7,7 +7,8 @@
 | Architecture note | `docs/ARCHITECTURE.md` |
 | AI workflow note | `docs/AI_WORKFLOW.md` |
 | Screenshots | `docs/screenshots/` |
-| Live product URL | **TO ADD** |
+| Live product | https://doc-editor-black.vercel.app |
+| Repository | https://github.com/Sushanth18052005/Doc_editor |
 | Walkthrough video | `VIDEO_URL.txt`, and `walkthrough/` with captions |
 
 ## Test accounts

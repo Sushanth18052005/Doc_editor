@@ -2,6 +2,8 @@
 
 A small document editor for teams. Several people can write in the same document at once and see each other's cursors.
 
+**Live demo:** https://doc-editor-black.vercel.app
+
 ## Run it locally
 
 You need Node.js 20.9 or newer. No account or paid service is required.
@@ -66,5 +68,7 @@ Vercel does not keep local files, so it needs a hosted database. [Turso](https:/
 1. Create a Turso database, and copy its URL and token.
 2. Import this project into Vercel.
 3. Add `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` as environment variables, then deploy.
+
+`vercel.json` runs the app in Mumbai (`bom1`), next to the demo database. Change it to the region closest to yours, because every save makes several database calls.
 
 Tables and sample data are created on the first visit. A `Dockerfile` is included for hosts with a persistent disk; it keeps its database in the `/data` volume.
