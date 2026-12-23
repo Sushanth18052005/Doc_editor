@@ -2,7 +2,8 @@
 
 | Item | Where |
 |---|---|
-| Source code | This folder |
+| Source code | `ajaia-docs-source.zip` in the Drive folder, or the repository below |
+| Copies of the notes | `README.md`, `ARCHITECTURE.md` and `AI_WORKFLOW.md` are also next to the zip in Drive |
 | Setup and run instructions | `README.md` |
 | Architecture note | `docs/ARCHITECTURE.md` |
 | AI workflow note | `docs/AI_WORKFLOW.md` |

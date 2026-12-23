@@ -1,7 +1,5 @@
 # AI workflow note
 
-> Draft based on the project's actual history. Please check it and put it in your own words before submitting.
-
 ## Tools
 
 - **Kilo Code with DeepSeek V4.1 Flash** built the first version: database, API, access rules, first interface and first tests.
