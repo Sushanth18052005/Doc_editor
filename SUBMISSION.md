@@ -1,0 +1,29 @@
+# Submission
+
+| Item | Where |
+|---|---|
+| Source code | This folder |
+| Setup and run instructions | `README.md` |
+| Architecture note | `docs/ARCHITECTURE.md` |
+| AI workflow note | `docs/AI_WORKFLOW.md` |
+| Screenshots | `docs/screenshots/` |
+| Live product URL | **TO ADD** |
+| Walkthrough video URL | `VIDEO_URL.txt` (**TO ADD**) |
+
+## Test accounts
+
+Maya Chen, Arun Patel, Sofia Reyes and Jordan Lee. Pick one on the first screen; there are no passwords. For live editing, use two different browsers or a private window.
+
+## Working
+
+Creating, renaming, deleting, multi-select, formatting (including fonts, sizes and colors), Viewing mode, autosave, live co-editing with cursors, pictures, tables, outline, version history, `.txt`/`.md`/`.docx` import (Word formatting is kept), attachments, sharing with edit or read-only access, and Markdown export.
+
+## Partial
+
+- Word import leaves out headers, footers, footnotes, text boxes, equations and columns. Pages scroll continuously.
+- Sign-in is simulated.
+- Offline edits are lost if the tab is closed before reconnecting.
+
+## Next 2 to 4 hours
+
+Comments, offline storage, real accounts, and separate file storage.

@@ -1,0 +1,12 @@
+services:
+  ajaia-docs:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: file:/data/ajaia.db
+    volumes:
+      - ajaia-data:/data
+
+volumes:
+  ajaia-data:
